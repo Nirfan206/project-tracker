@@ -1,8 +1,23 @@
-generator client { provider = "prisma-client-js" }
-datasource db { provider = "postgresql"; url = env("DATABASE_URL") }
+generator client {
+  provider = "prisma-client-js"
+}
 
-enum Kind   { P S }
-enum Status { NOT_STARTED IN_PROGRESS COMPLETED BLOCKED }
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Kind {
+  P
+  S
+}
+
+enum Status {
+  NOT_STARTED
+  IN_PROGRESS
+  COMPLETED
+  BLOCKED
+}
 
 model Member {
   id      Int      @id @default(autoincrement())
