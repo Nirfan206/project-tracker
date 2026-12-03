@@ -1,7 +1,7 @@
 {
   "name": "tracker-backend",
   "type": "module",
-  "engines": { "node": ">=18" },
+  "engines": { "node": "20.x" },
   "scripts": {
     "dev": "node src/server.js",
     "start": "prisma migrate deploy && node prisma/seed.js && node src/server.js",
