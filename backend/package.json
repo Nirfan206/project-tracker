@@ -4,7 +4,7 @@
   "engines": { "node": "20.x" },
   "scripts": {
     "dev": "node src/server.js",
-    "start": "prisma migrate deploy && node prisma/seed.js && node src/server.js",
+    "start": "prisma db push --skip-generate && node prisma/seed.js && node src/server.js",
     "postinstall": "prisma generate",
     "migrate": "prisma migrate deploy",
     "seed": "node prisma/seed.js"
