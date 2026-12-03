@@ -1,0 +1,2 @@
+@import "tailwindcss";
+input, select, textarea { @apply border border-gray-300 rounded px-2 py-1 w-full bg-white; }
