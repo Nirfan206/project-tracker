@@ -2,6 +2,8 @@ import "dotenv/config";
 import express from "express";
 import cors from "cors";
 import { PrismaClient } from "@prisma/client";
+import path from "path";
+import { fileURLToPath } from "url";
 
 const prisma = new PrismaClient();
 const app = express();
@@ -152,5 +154,10 @@ app.get("/api/dashboard", async (_, res) => {
     delayed: tasks.filter((t) => t.Day.day < currentDay && t.status !== "COMPLETED").length,
   });
 });
+
+// Serve the React build from the same service (one public link)
+const dist = path.join(path.dirname(fileURLToPath(import.meta.url)), "../../frontend/dist");
+app.use(express.static(dist));
+app.get("*", (req, res) => (req.path.startsWith("/api") ? bad(res, "Not found", 404) : res.sendFile(path.join(dist, "index.html"))));
 
 app.listen(process.env.PORT || 4000, () => console.log("API on", process.env.PORT || 4000));
