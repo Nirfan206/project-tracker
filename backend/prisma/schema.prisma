@@ -1,0 +1,65 @@
+generator client { provider = "prisma-client-js" }
+datasource db { provider = "postgresql"; url = env("DATABASE_URL") }
+
+enum Kind   { P S }
+enum Status { NOT_STARTED IN_PROGRESS COMPLETED BLOCKED }
+
+model Member {
+  id      Int      @id @default(autoincrement())
+  name    String   @unique
+  tasks   Task[]
+  reports Report[]
+}
+
+model Day {
+  day         Int    @id            // 0..50
+  phase       Int                   // 1: 0-20, 2: 21-35, 3: 36-50
+  module      String
+  deliverable String
+  detailTitle String?               // from detailed pages 5-16
+  tasks       Task[]
+}
+
+// Planned assignment (from PDF) + current tracked status. Never deleted.
+model Task {
+  id          Int      @id @default(autoincrement())
+  day         Int
+  memberId    Int
+  kind        Kind
+  title       String                // planned task, exact PDF text
+  detail      String?               // "what to actually build" (detail pages)
+  observable  String?               // "what we should see"
+  status      Status   @default(NOT_STARTED)
+  actualPct   Int      @default(0)  // actual, derived from latest saved report
+  completedAt DateTime?
+  Day         Day      @relation(fields: [day], references: [day])
+  member      Member   @relation(fields: [memberId], references: [id])
+  reports     Report[]
+  @@unique([day, memberId, kind])
+}
+
+model Report {
+  id             String   @id @default(uuid())
+  seq            Int      @unique @default(autoincrement())  // shown as R-0001
+  taskId         Int
+  memberId       Int
+  day            Int
+  reportDate     DateTime @db.Date
+  kind           Kind
+  workCompleted  String
+  implementation String?
+  filesModified  String?
+  hoursSpent     Decimal  @db.Decimal(3, 2)
+  completionPct  Int
+  status         Status
+  problems       String?
+  blockers       String?
+  evidenceUrl    String?
+  nextPlan       String?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+  task           Task     @relation(fields: [taskId], references: [id])
+  member         Member   @relation(fields: [memberId], references: [id])
+  @@unique([taskId, reportDate])    // prevents duplicate submissions
+  @@index([memberId, reportDate])
+}

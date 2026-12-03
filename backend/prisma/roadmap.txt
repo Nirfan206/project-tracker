@@ -1,0 +1,51 @@
+0|Self assessment|React assessment|environment setup|Express/PostgreSQL assessment|setup|PyTorch/Pandas assessment|setup|Skill gaps identified
+1|Hello World|React ping UI|API testing|Express routes|frontend connection|Python environment and HDF5 inspection|Docker check|Ping works
+2|UK-DALE parsing|Upload UI|upload testing|Multer upload API|database connection|HDF5 parsing|CSV validation|Upload and parsing work
+3|Room + appliance schema|Data table|schema validation|Four database tables|data mapping|Appliance-room mapping|insert testing|Shared roomwise data
+4|Bill calculation|Bill cards|chart validation|Slab-rate API|bulk insertion|Appliance bill calculation|calculation testing|Bill matches test data
+5|Sliding window|Prediction page|API integration|Data API|response validation|60-minute dataset|data validation|Correct dataset shape
+6|Dummy prediction|Predict button|loading UI|Node–Python integration|endpoint testing|Dummy FastAPI prediction|output validation|Predict returns 42.0
+7|Store prediction|History UI|API integration|Prediction storage|DB validation|CNN module|model interface|Prediction saved
+8|CNN + BiLSTM|Model comparison UI|chart integration|Metrics API|model response testing|CNN + BiLSTM|training verification|Forward pass works
+9|SA + training loop|Loading UI|training status|CORS + middleware|Python connection|Self-attention and training|loss monitoring|Loss decreases
+10|Integration 1|Full upload-to-chart UI|end-to-end testing|Docker services|integration testing|Train 100 rows|inference testing|Full loop works
+11|Full training|Prediction UI|training visualization|Bulk insert optimization|DB performance|Three group models|training evaluation|Baseline weights saved
+12|Baseline sanity|Metrics cards|metric visualization|Data stats API|sanity validation|UK-DALE comparison|benchmark analysis|Sanity check passed
+13|Real prediction|Real prediction chart|output display|Prediction API|API testing|Real model inference|inference testing|Real prediction works
+14|Edge cases|Empty states|UI validation|API validation|invalid requests|Pydantic validation|bad-data testing|Bad CSV rejected
+15|Integration 2|Prediction UI testing|debugging|Node → Python → DB|API tests|Model loading tests|inference debugging|End-to-end works
+16|Ablation baseline|Ablation charts|metric display|Metrics table|DB validation|Baseline ablation|results validation|Three variants recorded
+17|Baselines|Chart legends|comparison UI|Metrics API|response testing|SVM, LR and GRU|benchmark testing|Baseline R² recorded
+18|Model switching|Model dropdown|UI testing|ModelType API|parameter validation|Save model weights|switching test|Model switching works
+19|Freeze preparation|History table|UI verification|History API|DB verification|Verify model weights|benchmark review|History verified
+20|Benchmark freeze|Freeze dashboard|report preparation|Verify APIs|integration check|Freeze metrics|model backup|Baseline recorded
+21|Multi-scale CNN|Data table|API integration|Data API|feature testing|Parallel Conv1D (3,5,7)|forward-pass testing|Forward pass OK
+22|Multi-head attention|MIC chart|metric visualization|Features API|endpoint testing|Four-head MHA|attention testing|MHA works
+23|Train + evaluate|Data quality card|result visualization|Quality API|model logging|Freeze CNN layers and fine-tune|evaluation|R² improvement measured
+24|Weather feasibility|Weather input form|error toasts|Winston logging|error API|Weather feasibility|matching analysis|Decision made
+25|Mid-review|Frontend demo|presentation preparation|Backend demo|API explanation|Baseline vs Upgrade 1|metrics explanation|Guide feedback
+26|Calendar features|Date picker and CSV download|UI testing|Export API|CSV validation|Weekend and cyclical time features|retraining|Calendar improvement
+27|Per-group tuning|Group selector|chart validation|Polling endpoint|API integration|High/medium/low-power models|group evaluation|Per-group R²
+28|Optuna + RAG setup|Input sanitization|UI validation|pgvector and rag_chunks|Docker integration|Optuna 50 trials|optimization evaluation|Best parameters, pgvector ready
+29|Retraining + RAG UI|Model info card|UI integration|Model-info + embedding API|Python connection|Retrain and save upgraded weights|model evaluation|Upgraded model saved
+30|Integration 4|Connect all pages|UI testing|Docker and load-test infrastructure|API testing|Model + RAG stress testing|model debugging|100 concurrent requests tested
+31|Peak bias correction|Chat skeleton|UI testing|Vector search API|integration|Peak bias correction|RMSE analysis|Correction evaluated
+32|Final evaluation|Chat messages UI|metrics display|Chat API|response testing|Evaluate all appliances|per-group metric analysis|Final metrics table
+33|RAG chunking + embedding|Citation display|frontend testing|Hybrid search API|DB integration|Chunk manuals and tariffs; generate embeddings||Top-K chunks retrieved
+34|Hybrid search + RRF|Citation styling|source display|Hybrid search + reranking API|API tests|tsvector + RRF; reranking logic||Hybrid search improves retrieval
+35|LLM answer + freeze|Final chatbot UI|citation validation|Final Chat API|security and API tests|LLM prompt and cited answers|answer evaluation|Model and RAG frozen
+36|Report start|Frontend architecture|screenshots|Backend + DB schema|architecture review|Model architecture and baseline comparison|results|Three sections drafted
+37|Docker final|Verify frontend|UI testing|Verify backend + DB|Docker configuration|Verify Python + pgvector|model deployment|Docker Compose works
+38|Responsive + CPU|Mobile testing|responsive fixes|Slow-network testing|API performance|CPU inference|latency testing|Mobile + CPU work
+39|Bug fixing|Fix UI bugs|regression testing|Fix API bugs|DB debugging|Fix model + RAG bugs|prediction testing|No known critical bugs
+40|Integration 5|Full app testing|UI regression|Docker everywhere|deployment testing|Model + RAG load testing|inference validation|Everything works
+41|Report|UI/UX section|screenshots|API documentation|technical review|Data preprocessing|diagrams|Three more sections
+42|Report|Ablation UI section|chart images|Docker deployment section|deployment screenshots|Results + ablation|metric tables|Report 80% complete
+43|PPT|Introduction + problem statement|visuals|Methodology + architecture|diagrams|Baseline vs upgraded results|metrics|PPT drafted
+44|PPT|Screenshots|slide design|API flow diagram|architecture check|Loss curves + metrics|graph validation|PPT complete
+45|Demo video|Record frontend flow|script|Record API/DB flow|deployment|Record model/RAG flow|results|Video recorded
+46|Rehearsal 1|Present frontend|feedback collection|Present backend|debugging|Present ML + RAG|result explanation|Feedback collected
+47|Final bug fixes|Fix UI|regression|Fix APIs|deployment verification|Fix model + RAG|final evaluation|Fixes completed
+48|Submission|Submit report + PPT|formatting|Verify technical documentation|submission checks|Verify ML results|results documentation|Submitted
+49|Rehearsal 2|Full presentation|timing|Full run-through|API demo|Full run-through|model demo|No blockers
+50|FINAL DEMO|Frontend demo|application explanation|Backend demo|architecture explanation|Model + RAG demo|results explanation|Final demo done
